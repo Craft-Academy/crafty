@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "tsc --noEmit ./index.ts && esbuild index.ts --bundle --platform=node --format=cjs --outfile=dist/index.js"
+    "build": "tsc --noEmit ./index.ts && esbuild index.ts --bundle --platform=node --format=cjs --outfile=dist/index.js",
+    "test": "jest"
   },
   "bin": {
     "crafty": "dist/index.js"
@@ -13,8 +14,11 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@types/jest": "^30.0.0",
     "@types/node": "^18.13.0",
     "esbuild": "^0.17.8",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.16",
     "typescript": "^4.9.5"
   }
 }
